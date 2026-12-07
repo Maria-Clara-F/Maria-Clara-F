@@ -24,7 +24,6 @@ int main(void) {
 
 - 📚 Focada em lógica de programação, estruturas de dados e desenvolvimento
 - 🎮 Curto criar jogos — estudando **Unity** e modelagem 3D no **Blender**
-- 🐍 Também dou aula de Python
 
 ---
 
