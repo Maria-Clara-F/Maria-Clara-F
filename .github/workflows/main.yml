@@ -1,33 +1,45 @@
-name: Generate Datas
+name: Atualizar perfil
 
 on:
   schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+    - cron: "0 0 * * *"   # todo dia à meia-noite (UTC)
+  workflow_dispatch:       # botão "Run workflow" na aba Actions
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - ".github/workflows/main.yml"
+
+permissions:
+  contents: write
 
 jobs:
   build:
-    name: Jobs to update datas
+    name: Gerar cobrinha e estatísticas
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout Repository
+      - name: Baixar o repositório
         uses: actions/checkout@v4
 
-      - name: generate github-contribution-grid-snake.svg
+      - name: Gerar a cobrinha de contribuições
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: Maria-Clara-F
           outputs: |
-            github-contribution-grid-snake.svg
-            github-contribution-grid-snake-dark.svg?palette=github-dark
+            assets/snake.svg
+            assets/snake-dark.svg?palette=github-dark
+
+      - name: Gerar cards de estatísticas
+        run: python3 scripts/gerar_cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          
-      - name: Commit and Push Snake
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898282+github-actions[bot]@://github.com"
-          git add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
-          git commit -m "Update snake animation" || exit 0
-          git push origin main
+          GITHUB_USER: Maria-Clara-F
+          OUTPUT_DIR: assets
 
+      - name: Salvar no repositório
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git commit -m "Atualiza cobrinha e estatísticas" || exit 0
+          git push
