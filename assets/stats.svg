@@ -10,7 +10,7 @@
   <rect x="0.5" y="0.5" width="349" height="199" rx="12" fill="#1e1b2e" stroke="#3b3456"/>
   <text x="24" y="38" class="t">📊 Minhas estatísticas</text>
   <g class="l" style="animation-delay:0ms"><text x="24" y="72" class="r">📦  Repositórios</text><text x="326" y="72" class="v" text-anchor="end">3</text></g>
-  <g class="l" style="animation-delay:120ms"><text x="24" y="98" class="r">📝  Commits</text><text x="326" y="98" class="v" text-anchor="end">48</text></g>
+  <g class="l" style="animation-delay:120ms"><text x="24" y="98" class="r">📝  Commits</text><text x="326" y="98" class="v" text-anchor="end">51</text></g>
   <g class="l" style="animation-delay:240ms"><text x="24" y="124" class="r">🔀  Pull requests</text><text x="326" y="124" class="v" text-anchor="end">0</text></g>
   <g class="l" style="animation-delay:360ms"><text x="24" y="150" class="r">⭐  Estrelas</text><text x="326" y="150" class="v" text-anchor="end">0</text></g>
   <g class="l" style="animation-delay:480ms"><text x="24" y="176" class="r">👥  Seguidores</text><text x="326" y="176" class="v" text-anchor="end">2</text></g>
