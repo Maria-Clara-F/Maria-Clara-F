@@ -4,7 +4,7 @@
 
 *Estudante de Ciência da Computação · aprendendo um pouquinho todo dia*
 
-<a href="https://www.instagram.com/_lov3_s/" target="_blank"><img src="https://img.shields.io/badge/Instagram-@__lov3__s-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @_lov3_s"></a>
+<a href="https://www.instagram.com/_lov3_s/" target="_blank"><img src="assets/badge-instagram.svg" alt="Instagram @_lov3_s"></a>
 </div>
 
 ---
@@ -34,7 +34,7 @@ int main(void) {
 <p>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%23-aprendendo-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C# (aprendendo)">
+  <img src="assets/badge-csharp.svg" alt="C# (aprendendo)">
 </p>
 
 **Ferramentas**
