@@ -52,6 +52,7 @@ int main(void) {
 
 | Projeto | O que é |
 |---|---|
+| 🃏 [Flashcards em Python](https://github.com/Maria-Clara-F/Flashcards_python) | Programa de terminal para criar flashcards, estudar por baralho e revisar os mais difíceis |
 | 🔴 [Cadastro de Pokémon](https://github.com/Maria-Clara-F/Cadastro-de-Pok-mon) | Sistema de cadastro de pokémons em C |
 | 🧰 [Funções úteis](https://github.com/Maria-Clara-F/Funcoes_uteis) | Coleção de funções que reaproveito nos meus programas |
 | 🌱 [Programas iniciante](https://github.com/Maria-Clara-F/Programas_iniciante) | Meus primeiros programas e exercícios |
