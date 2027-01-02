@@ -90,8 +90,6 @@ def moldura(largura, altura, titulo, conteudo):
     .r {{ font: 400 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: {TEXTO}; }}
     .v {{ font: 700 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: {DESTAQUE}; }}
     .s {{ font: 400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; fill: {SUAVE}; }}
-    .l {{ opacity: 0; animation: aparecer .5s ease-out forwards; }}
-    @keyframes aparecer {{ to {{ opacity: 1; }} }}
   </style>
   <rect x="0.5" y="0.5" width="{largura - 1}" height="{altura - 1}" rx="12" fill="{FUNDO}" stroke="{BORDA}"/>
   <text x="24" y="38" class="t">{escape(titulo)}</text>
@@ -113,7 +111,7 @@ def card_stats(d):
     for i, (icone, rotulo, valor) in enumerate(linhas):
         texto_valor = "—" if valor is None else f"{valor:,}".replace(",", ".")
         partes.append(
-            f'  <g class="l" style="animation-delay:{i * 120}ms">'
+            f'  <g>'
             f'<text x="24" y="{y}" class="r">{icone}  {rotulo}</text>'
             f'<text x="326" y="{y}" class="v" text-anchor="end">{texto_valor}</text></g>'
         )
@@ -145,7 +143,7 @@ def card_linguagens(d, maximo=6):
         cor = CORES_LINGUAGENS.get(nome, DESTAQUE)
         pct = 100 * tam / total
         partes.append(
-            f'  <g class="l" style="animation-delay:{i * 120}ms">'
+            f'  <g>'
             f'<circle cx="{cx + 5}" cy="{cy - 4}" r="5" fill="{cor}"/>'
             f'<text x="{cx + 16}" y="{cy}" class="r">{escape(nome)}</text>'
             f'<text x="{cx + 146}" y="{cy}" class="s" text-anchor="end">{pct:.1f}%</text></g>'
